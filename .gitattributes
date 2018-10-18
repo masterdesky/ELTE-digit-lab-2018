@@ -1,0 +1,2 @@
+"Measurements' notebooks/radar/csomag.wav" filter=lfs diff=lfs merge=lfs -text
+"Measurements' notebooks/radar/korkep.wav" filter=lfs diff=lfs merge=lfs -text
