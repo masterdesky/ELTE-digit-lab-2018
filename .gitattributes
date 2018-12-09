@@ -1,6 +1,8 @@
 "Measurements' notebooks/fourier/hullam.dat" filter=lfs diff=lfs merge=lfs -text
 "Measurements' notebooks/fourier/meleg_hideg.dat" filter=lfs diff=lfs merge=lfs -text
 "Measurements' notebooks/fourier/semmi.dat" filter=lfs diff=lfs merge=lfs -text
+"Measurements' notebooks/hang/hang.wav" filter=lfs diff=lfs merge=lfs -text
+"Measurements' notebooks/hang/sin1.wav" filter=lfs diff=lfs merge=lfs -text
 "Measurements' notebooks/müon/meres.dat" filter=lfs diff=lfs merge=lfs -text
 "Measurements' notebooks/müon/meres2.dat" filter=lfs diff=lfs merge=lfs -text
 "Measurements' notebooks/müon/meres3.dat" filter=lfs diff=lfs merge=lfs -text
